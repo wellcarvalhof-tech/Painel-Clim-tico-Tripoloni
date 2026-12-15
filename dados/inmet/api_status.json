@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-14T01:11:00+00:00",
+ "executado_em": "2026-12-15T06:51:49+00:00",
  "com_token": false,
  "estacoes": {
   "A220": "ok: 0 horas",
@@ -9,7 +9,7 @@
   "A869": "ok: 0 horas",
   "A871": "ok: 0 horas",
   "A904": "ok: 0 horas",
-  "A951": "erro: Remote end closed connection without response",
+  "A951": "ok: 0 horas",
   "A955": "ok: 0 horas",
   "B804": "ok: 0 horas",
   "B806": "ok: 0 horas"
